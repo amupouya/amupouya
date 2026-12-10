@@ -63,30 +63,53 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🦋 <a href="https://github.com/amupouya/papilio">Papilio</a></h3>
-      <p>A modular foundation for Python APIs, evolved from Fastamu. Module discovery, dependency injection, repositories, and transactions — less wiring, more application code.</p>
-      <p><code>FastAPI</code> <code>Dishka</code> <code>SQLAlchemy</code></p>
-      <a href="https://github.com/amupouya/papilio/stargazers"><img src="https://img.shields.io/github/stars/amupouya/papilio?style=flat-square&label=stars&color=A78BFA&labelColor=181428" alt="Papilio stars"></a>
+      <h3>🌐 <a href="https://amupouya.org/pages/papiliovpn.html">PapilioVPN</a></h3>
+      <p>VPN management platform with a Go runtime for Linux, a Python control plane, and an operator panel in development.</p>
+      <p><code>Go</code> <code>Python</code> <code>gRPC</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/amupouya/papilio-tasks">Papilio Tasks</a></h3>
-      <p>Background jobs, scheduling, and projections. Typed event publishers and subscribers, with the infrastructure you choose.</p>
-      <p><code>Taskiq</code> <code>FastStream</code> <code>Dishka</code></p>
-      <a href="https://github.com/amupouya/papilio-tasks/stargazers"><img src="https://img.shields.io/github/stars/amupouya/papilio-tasks?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Papilio Tasks stars"></a>
+      <h3>⬇️ <a href="https://github.com/amupouya/papilio-downloader">Papilio Downloader</a></h3>
+      <p>Open-source, self-hosted Telegram downloader with a Mini App, background jobs, and a web admin workspace. <a href="https://github.com/amupouya/papilio-downloader/releases/latest">Latest release</a>.</p>
+      <p><code>Python</code> <code>NATS JetStream</code> <code>Vue</code></p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3>🦋 <a href="https://github.com/amupouya/papilio-api">Papilio API</a></h3>
+      <p>Typed HTTP tools that keep controllers and request and response types inside their feature modules.</p>
+      <p><code>FastAPI</code> <code>Litestar</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗄️ <a href="https://github.com/amupouya/papilio-db">Papilio DB</a></h3>
+      <p>Typed relational database tools with repositories, shared transactions, and database-specific dialects.</p>
+      <p><code>SQLAlchemy</code> <code>Dishka</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/amupouya/papilio-tasks">Papilio Tasks</a></h3>
+      <p>Background jobs, schedules, and typed events for modular Python applications.</p>
+      <p><code>Taskiq</code> <code>FastStream</code> <code>Celery</code></p>
+      <a href="https://github.com/amupouya/papilio-tasks/stargazers"><img src="https://img.shields.io/github/stars/amupouya/papilio-tasks?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Papilio Tasks stars"></a>
+    </td>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/amupouya/digikala-mcp">Digikala MCP</a></h3>
       <p>An MCP server for product discovery, research, and offer comparison. Cart operations with an execution journal.</p>
       <p><code>FastMCP</code> <code>Pydantic</code> <code>httpx</code></p>
       <a href="https://github.com/amupouya/digikala-mcp/stargazers"><img src="https://img.shields.io/github/stars/amupouya/digikala-mcp?style=flat-square&label=stars&color=A78BFA&labelColor=181428" alt="Digikala MCP stars"></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/amupouya/iranian-marketplaces-sdk">Marketplace SDK</a></h3>
+      <h3>🔗 <a href="https://github.com/Goldis-Team/iranian-marketplaces-sdk">Marketplace SDK</a></h3>
       <p>Typed Python clients for Digikala, Snapp Shop, Basalam, and Tapsi Shop. One consistent interface, sync or async.</p>
       <p><code>Python</code> <code>Pydantic</code> <code>httpx</code></p>
-      <a href="https://github.com/amupouya/iranian-marketplaces-sdk/stargazers"><img src="https://img.shields.io/github/stars/amupouya/iranian-marketplaces-sdk?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Iranian Marketplaces SDK stars"></a>
+      <a href="https://github.com/Goldis-Team/iranian-marketplaces-sdk/stargazers"><img src="https://img.shields.io/github/stars/Goldis-Team/iranian-marketplaces-sdk?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Iranian Marketplaces SDK stars"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🥇 <a href="https://amupouya.org/pages/auryx.html">Auryx Commerce / Talamala</a></h3>
+      <p>Gold-commerce backend built at Goldis and handed over to Zargartav for Talamala. Catalog, business workflows, background jobs, and search.</p>
+      <p><code>FastAPI</code> <code>PostgreSQL</code> <code>RabbitMQ</code></p>
     </td>
   </tr>
   <tr>
@@ -96,7 +119,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
       <p><code>Concurrency</code> <code>PostgreSQL</code> <code>Redis</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🥇 Digital Gold Trading — Talamala</h3>
+      <h3>🥇 Digital Gold Trading</h3>
       <p>Automated gold trading on a <b>RabbitMQ</b> + <b>Redis</b> queue-worker architecture. Background execution, coordination, and real-time workflows.</p>
       <p><code>RabbitMQ</code> <code>Redis</code> <code>Workers</code></p>
     </td>
