@@ -87,16 +87,40 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🕸️ <a href="https://github.com/amupouya/papilio-graph">Papilio Graph</a></h3>
+      <p>Typed Neo4j models and in-memory graph and tree algorithms backed by Rust.</p>
+      <p><code>Python</code> <code>Neo4j</code> <code>Rust</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/amupouya/papilio-search">Papilio Search</a> &amp; <a href="https://github.com/amupouya/papilio-vector">Papilio Vector</a></h3>
+      <p>Full-text and faceted search with Elasticsearch and Typesense, plus typed vector collections for Qdrant and Chroma.</p>
+      <p><code>Python</code> <code>Search</code> <code>Vector databases</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧰 <a href="https://github.com/amupouya/papilio-tools">Papilio Tools</a> &amp; <a href="https://github.com/amupouya/papilio-cache">Papilio Cache</a></h3>
+      <p>Typed settings, module discovery, and data transformations, alongside in-memory and Redis caching.</p>
+      <p><code>Python</code> <code>Redis</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Papilio utilities</h3>
+      <p><a href="https://github.com/amupouya/papilio-tabular">Papilio Tabular</a> reads and writes spreadsheet and text formats, <a href="https://github.com/amupouya/papilio-locale">Papilio Locale</a> handles formatting and calendars, and <a href="https://github.com/amupouya/papilio-security">Papilio Security</a> provides password hashing, tokens, and signatures.</p>
+      <p><code>Python</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/amupouya/papilio-tasks">Papilio Tasks</a></h3>
       <p>Background jobs, schedules, and typed events for modular Python applications.</p>
       <p><code>Taskiq</code> <code>FastStream</code> <code>Celery</code></p>
-      <a href="https://github.com/amupouya/papilio-tasks/stargazers"><img src="https://img.shields.io/github/stars/amupouya/papilio-tasks?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Papilio Tasks stars"></a>
+      <a href="https://github.com/amupouya/papilio-tasks"><img src="https://img.shields.io/github/stars/amupouya/papilio-tasks?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Papilio Tasks stars"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/amupouya/digikala-mcp">Digikala MCP</a></h3>
       <p>An MCP server for product discovery, research, and offer comparison. Cart operations with an execution journal.</p>
       <p><code>FastMCP</code> <code>Pydantic</code> <code>httpx</code></p>
-      <a href="https://github.com/amupouya/digikala-mcp/stargazers"><img src="https://img.shields.io/github/stars/amupouya/digikala-mcp?style=flat-square&label=stars&color=A78BFA&labelColor=181428" alt="Digikala MCP stars"></a>
+      <a href="https://github.com/amupouya/digikala-mcp"><img src="https://img.shields.io/github/stars/amupouya/digikala-mcp?style=flat-square&label=stars&color=A78BFA&labelColor=181428" alt="Digikala MCP stars"></a>
     </td>
   </tr>
   <tr>
@@ -104,7 +128,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
       <h3>🔗 <a href="https://github.com/Goldis-Team/iranian-marketplaces-sdk">Marketplace SDK</a></h3>
       <p>Typed Python clients for Digikala, Snapp Shop, Basalam, and Tapsi Shop. One consistent interface, sync or async.</p>
       <p><code>Python</code> <code>Pydantic</code> <code>httpx</code></p>
-      <a href="https://github.com/Goldis-Team/iranian-marketplaces-sdk/stargazers"><img src="https://img.shields.io/github/stars/Goldis-Team/iranian-marketplaces-sdk?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Iranian Marketplaces SDK stars"></a>
+      <a href="https://github.com/Goldis-Team/iranian-marketplaces-sdk"><img src="https://img.shields.io/github/stars/Goldis-Team/iranian-marketplaces-sdk?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Iranian Marketplaces SDK stars"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🥇 <a href="https://amupouya.org/pages/auryx.html">Auryx Commerce / Talamala</a></h3>
