@@ -60,6 +60,8 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
 
 ## `$ cat /proc/pouya/projects`
 
+**[Papilio Framework](https://github.com/amupouya/papilio-framework)** — Python application framework with a CLI for scaffolding modular, layered, or MVC projects and wiring web, database, and worker components. [Latest release](https://github.com/amupouya/papilio-framework/releases/latest).
+
 <table>
   <tr>
     <td width="50%" valign="top">
