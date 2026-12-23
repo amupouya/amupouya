@@ -108,6 +108,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
     <td width="50%" valign="top">
       <h3>📦 Papilio utilities</h3>
       <p><a href="https://github.com/amupouya/papilio-tabular">Papilio Tabular</a> reads and writes spreadsheet and text formats, <a href="https://github.com/amupouya/papilio-locale">Papilio Locale</a> handles formatting and calendars, and <a href="https://github.com/amupouya/papilio-security">Papilio Security</a> provides password hashing, tokens, and signatures.</p>
+      <p><a href="https://github.com/amupouya/papilio-cli">Papilio CLI</a> provides Rich terminal output and logging, with optional async Typer commands and Dishka dependency injection.</p>
       <p><code>Python</code></p>
     </td>
   </tr>
