@@ -90,8 +90,8 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
   <tr>
     <td width="50%" valign="top">
       <h3>🕸️ <a href="https://github.com/amupouya/papilio-graph">Papilio Graph</a></h3>
-      <p>Typed Neo4j models and in-memory graph and tree algorithms backed by Rust.</p>
-      <p><code>Python</code> <code>Neo4j</code> <code>Rust</code></p>
+      <p>Typed Neo4j models, relationship queries, and transactions with synchronous and asynchronous Neomodel APIs.</p>
+      <p><code>Python</code> <code>Neo4j</code> <code>Neomodel</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 <a href="https://github.com/amupouya/papilio-search">Papilio Search</a> &amp; <a href="https://github.com/amupouya/papilio-vector">Papilio Vector</a></h3>
