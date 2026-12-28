@@ -60,7 +60,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
 
 ## `$ cat /proc/pouya/projects`
 
-**[Papilio Framework](https://github.com/amupouya/papilio-framework)** — Python application framework with a CLI for scaffolding modular, layered, or MVC projects and wiring web, database, and worker components. [Latest release](https://github.com/amupouya/papilio-framework/releases/latest).
+**[Papilio Framework](https://github.com/amupouya/papilio-framework)** — Scaffold modular, layered, or MVC Python apps with FastAPI or Litestar, plus configurable storage and background workers. [Latest release](https://github.com/amupouya/papilio-framework/releases/latest).
 
 <table>
   <tr>
@@ -101,7 +101,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧰 <a href="https://github.com/amupouya/papilio-tools">Papilio Tools</a> &amp; <a href="https://github.com/amupouya/papilio-cache">Papilio Cache</a></h3>
+      <h3>🧰 <a href="https://github.com/PapilioAPI/papilio-tools">Papilio Tools</a> &amp; <a href="https://github.com/amupouya/papilio-cache">Papilio Cache</a></h3>
       <p>Typed settings, module discovery, and data transformations, alongside in-memory and Redis caching.</p>
       <p><code>Python</code> <code>Redis</code></p>
     </td>
@@ -109,6 +109,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
       <h3>📦 Papilio utilities</h3>
       <p><a href="https://github.com/amupouya/papilio-tabular">Papilio Tabular</a> reads and writes spreadsheet and text formats, <a href="https://github.com/amupouya/papilio-locale">Papilio Locale</a> handles formatting and calendars, and <a href="https://github.com/amupouya/papilio-security">Papilio Security</a> provides password hashing, tokens, and signatures.</p>
       <p><a href="https://github.com/amupouya/papilio-cli">Papilio CLI</a> provides Rich terminal output and logging, with optional async Typer commands and Dishka dependency injection.</p>
+      <p><a href="https://github.com/amupouya/papilio-files">Papilio Files</a> provides typed byte streams, file conversion, and storage adapters for local disks and cloud services.</p>
       <p><code>Python</code></p>
     </td>
   </tr>
