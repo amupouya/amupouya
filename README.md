@@ -60,7 +60,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
 
 ## `$ cat /proc/pouya/projects`
 
-**[Papilio Framework](https://github.com/amupouya/papilio-framework)** — Scaffold modular, layered, or MVC Python apps with FastAPI or Litestar, plus configurable storage and background workers. [Latest release](https://github.com/amupouya/papilio-framework/releases/latest).
+**Papilio Framework** — Scaffold modular, layered, or MVC Python apps with FastAPI or Litestar, plus configurable storage and background workers.
 
 <table>
   <tr>
@@ -77,48 +77,47 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🦋 <a href="https://github.com/amupouya/papilio-api">Papilio API</a></h3>
+      <h3>🦋 Papilio API</h3>
       <p>Typed HTTP tools that keep controllers and request and response types inside their feature modules.</p>
       <p><code>FastAPI</code> <code>Litestar</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🗄️ <a href="https://github.com/amupouya/papilio-db">Papilio DB</a></h3>
+      <h3>🗄️ Papilio DB</h3>
       <p>Typed relational database tools with repositories, shared transactions, and database-specific dialects.</p>
       <p><code>SQLAlchemy</code> <code>Dishka</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕸️ <a href="https://github.com/amupouya/papilio-graph">Papilio Graph</a></h3>
+      <h3>🕸️ Papilio Graph</h3>
       <p>Typed Neo4j models, relationship queries, and transactions with synchronous and asynchronous Neomodel APIs.</p>
       <p><code>Python</code> <code>Neo4j</code> <code>Neomodel</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔍 <a href="https://github.com/amupouya/papilio-search">Papilio Search</a> &amp; <a href="https://github.com/amupouya/papilio-vector">Papilio Vector</a></h3>
+      <h3>🔍 Papilio Search &amp; Papilio Vector</h3>
       <p>Full-text and faceted search with Elasticsearch and Typesense, plus typed vector collections for Qdrant and Chroma.</p>
       <p><code>Python</code> <code>Search</code> <code>Vector databases</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧰 <a href="https://github.com/PapilioAPI/papilio-tools">Papilio Tools</a> &amp; <a href="https://github.com/amupouya/papilio-cache">Papilio Cache</a></h3>
+      <h3>🧰 Papilio Tools &amp; <a href="https://github.com/PapilioAPI/papilio-cache">Papilio Cache</a></h3>
       <p>Typed settings, module discovery, and data transformations, alongside in-memory and Redis caching.</p>
       <p><code>Python</code> <code>Redis</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>📦 Papilio utilities</h3>
-      <p><a href="https://github.com/amupouya/papilio-tabular">Papilio Tabular</a> reads and writes spreadsheet and text formats, <a href="https://github.com/amupouya/papilio-locale">Papilio Locale</a> handles formatting and calendars, and <a href="https://github.com/amupouya/papilio-security">Papilio Security</a> provides password hashing, tokens, and signatures.</p>
-      <p><a href="https://github.com/amupouya/papilio-cli">Papilio CLI</a> provides Rich terminal output and logging, with optional async Typer commands and Dishka dependency injection.</p>
-      <p><a href="https://github.com/amupouya/papilio-files">Papilio Files</a> provides typed byte streams, file conversion, and storage adapters for local disks and cloud services.</p>
+      <p><a href="https://github.com/PapilioAPI/papilio-tabular">Papilio Tabular</a> reads and writes spreadsheet and text formats, <a href="https://github.com/PapilioAPI/papilio-locale">Papilio Locale</a> handles formatting and calendars, and <a href="https://github.com/PapilioAPI/papilio-security">Papilio Security</a> provides password hashing, tokens, and signatures.</p>
+      <p><a href="https://github.com/PapilioAPI/papilio-cli">Papilio CLI</a> provides Rich terminal output and logging, with optional async Typer commands and Dishka dependency injection.</p>
+      <p><a href="https://github.com/PapilioAPI/papilio-files">Papilio Files</a> inspects and validates byte streams and provides file hashing and archive utilities.</p>
       <p><code>Python</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/amupouya/papilio-tasks">Papilio Tasks</a></h3>
+      <h3>⚡ Papilio Tasks</h3>
       <p>Background jobs, schedules, and typed events for modular Python applications.</p>
       <p><code>Taskiq</code> <code>FastStream</code> <code>Celery</code></p>
-      <a href="https://github.com/amupouya/papilio-tasks"><img src="https://img.shields.io/github/stars/amupouya/papilio-tasks?style=flat-square&label=stars&color=60A5FA&labelColor=181428" alt="Papilio Tasks stars"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/amupouya/digikala-mcp">Digikala MCP</a></h3>
