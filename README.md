@@ -60,7 +60,7 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
 
 ## `$ cat /proc/pouya/projects`
 
-**Papilio Framework** — Scaffold modular, layered, or MVC Python apps with FastAPI or Litestar, plus configurable storage and background workers.
+**[Papilio](https://github.com/PapilioAPI/papilio)** — Scaffold Python projects with independent apps, optional FastAPI or Litestar APIs, and configurable integrations for storage and background jobs. [PyPI](https://pypi.org/project/papilio-eco/).
 
 <table>
   <tr>
