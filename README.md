@@ -70,8 +70,8 @@ I care about typed integration boundaries, explicit async lifetimes, and choosin
       <p><code>Go</code> <code>Python</code> <code>gRPC</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⬇️ <a href="https://amupouya.org/pages/downloader.html">Papilio Downloader</a></h3>
-      <p>Self-hosted Telegram downloader with a Mini App, background jobs, and a web admin workspace. Public releases are currently unavailable.</p>
+      <h3>⬇️ <a href="https://github.com/amupouya/papilio-downloader">Papilio Downloader</a></h3>
+      <p>Open-source, self-hosted Telegram downloader with a Mini App, background jobs, and a web admin workspace. <a href="https://github.com/amupouya/papilio-downloader/releases/latest">Latest release</a>.</p>
       <p><code>Python</code> <code>NATS JetStream</code> <code>Vue</code></p>
     </td>
   </tr>
